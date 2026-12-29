@@ -2,14 +2,14 @@
 
 <p align="center"><b>Your PC. Your devices. One control center.</b></p>
 <p align="center">Turn your phone or tablet into a wireless Windows PC controller.<br>Monitor performance, stream your desktop, transfer files and customize dashboards.<br>No mobile app installation required.</p>
-<p align="center"><a href="https://github.com/deurai000/NEXUS/releases/latest"><b>Download</b></a> · <a href="#quick-start"><b>Quick Start</b></a> · <a href="#features">Features</a> · <a href="#development">Development</a></p>
+<p align="center"><a href="https://github.com/incogniting/NEXUS/releases/latest"><b>Download</b></a> · <a href="#quick-start"><b>Quick Start</b></a> · <a href="#features">Features</a> · <a href="#development">Development</a></p>
 <p align="center">
-<img src="https://img.shields.io/github/v/release/deurai000/NEXUS?label=Release" alt="Release">
+<img src="https://img.shields.io/github/v/release/incogniting/NEXUS?label=Release" alt="Release">
 <img src="https://img.shields.io/badge/Platform-Windows-0078D4" alt="Windows">
 <img src="https://img.shields.io/badge/Python-3.13-3776AB" alt="Python">
 <img src="https://img.shields.io/badge/Backend-Flask-000000" alt="Flask">
 <img src="https://img.shields.io/badge/Desktop-PySide6-41CD52" alt="PySide6">
-<img src="https://img.shields.io/github/stars/deurai000/NEXUS" alt="Stars">
+<img src="https://img.shields.io/github/stars/incogniting/NEXUS" alt="Stars">
 </p>
 
 | Navigation | Remote Control | System Monitor |
@@ -40,7 +40,7 @@ NEXUS connects a Windows desktop application to a browser-based controller. Use 
 
 ## Quick Start
 
-1. Download the Windows x64 installer from [Releases](https://github.com/deurai000/NEXUS/releases). If unavailable, see [Run from source](#run-from-source).
+1. Download the Windows x64 installer from [Releases](https://github.com/incogniting/NEXUS/releases). If unavailable, see [Run from source](#run-from-source).
 2. Open NEXUS and configure DuckDNS HTTPS or select another [connection mode](#connection-modes).
 3. Start the server, select **Pair New Device**, scan the QR code and approve the request on Windows.
 4. Open the controller in your browser and customize your dashboard.
@@ -186,7 +186,7 @@ Open **Media** to play or pause, skip tracks, stop playback, adjust volume, mute
 
 Both devices need to reach each other. For a phone browser without a local certificate, the DuckDNS setup below requires internet access for DNS and certificate setup. See [Connection modes](#connection-modes) for alternatives.
 
-1. On Windows x64, check [Releases](https://github.com/deurai000/NEXUS/releases) for a NEXUS setup executable. Installers include Python and are **unsigned**. If a release only contains source files, follow [Run from source](#run-from-source).
+1. On Windows x64, check [Releases](https://github.com/incogniting/NEXUS/releases) for a NEXUS setup executable. Installers include Python and are **unsigned**. If a release only contains source files, follow [Run from source](#run-from-source).
 2. Open **NEXUS** from Start. Choose **Settings → Configure DuckDNS HTTPS** and supply your own DuckDNS hostname and token.
 3. When **Server Online** appears, select **Pair New Device**. Scan the QR code within two minutes and name your device in the browser.
 4. Check the request on the PC. Approve only the device you just paired. Open the navigation menu on your phone to choose a control.
@@ -321,14 +321,14 @@ Proposed improvements, not currently available features:
 
 ## Contributing
 
-Report bugs or suggest features through [Issues](https://github.com/deurai000/NEXUS/issues). Include your NEXUS version, Windows version, browser and connection mode. Remove private credentials and pairing tokens from logs.
+Report bugs or suggest features through [Issues](https://github.com/incogniting/NEXUS/issues). Include your NEXUS version, Windows version, browser and connection mode. Remove private credentials and pairing tokens from logs.
 
 ## Star History
 
-<a href="https://www.star-history.com/#deurai000/NEXUS&Date"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=deurai000/NEXUS&type=Date&theme=dark"><img alt="NEXUS star history" src="https://api.star-history.com/svg?repos=deurai000/NEXUS&type=Date"></picture></a>
+<a href="https://www.star-history.com/#incogniting/NEXUS&Date"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=incogniting/NEXUS&type=Date&theme=dark"><img alt="NEXUS star history" src="https://api.star-history.com/svg?repos=incogniting/NEXUS&type=Date"></picture></a>
 
 ## Author
 
-**Samir Rai** · [GitHub](https://github.com/deurai000) · [LinkedIn](https://www.linkedin.com/in/samir-rai-0b22ab363/)
+**Samir Rai** · [GitHub](https://github.com/incogniting) · [LinkedIn](https://www.linkedin.com/in/samir-rai-0b22ab363/)
 
 <p align="center"><b>NEXUS</b><br>Your PC. Your devices. One control center.</p>
